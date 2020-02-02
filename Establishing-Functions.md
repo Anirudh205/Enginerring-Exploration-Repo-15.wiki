@@ -1,0 +1,11 @@
+# 2. Conceptual Design and Product Architecture 
+
+## 2.1 Establishing Functions
+  ###  Sl.No  Functions
+1.	         Rolling of tape.
+2.	         Holding the tape.
+3.	         Cutting of tapes one at a time.
+4.	         Sensing the empty tape.
+5.	         Dispense the cut tape.
+6.	         Refilling the tape.
+
