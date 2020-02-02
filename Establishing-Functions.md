@@ -15,3 +15,6 @@
 ## Clustering of Functions
 
 ![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Screenshot%20(4).png?raw=true)
+
+## Morphological Chart
+![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/snip1.PNG?raw=true)
