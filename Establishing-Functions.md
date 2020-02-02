@@ -8,4 +8,6 @@
 4.	         Sensing the empty tape.
 5.	         Dispense the cut tape.
 6.	         Refilling the tape.
+## Functional Tree
 
+![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Screenshot%20(2).png?raw=true)
