@@ -32,3 +32,4 @@
 |2.|Safety|8|
 |3.|Portability|7|
 |4.|User-friendly|6|
+|5.|Indication||3|
