@@ -33,3 +33,15 @@
 |3.|Portability|7|
 |4.|User-friendly|6|
 |5.|Indication|3|
+
+## Pugh Chart
+|OBJECTIVES|CONCEPT 1|CONCEPT 2|CONCEPT 3|CONCEPT 4|
+|--|--|--|--|--|
+|Semi-automatic|	
+|Safety|	
+|Portability|	
+|User-friendly|	
+|Indication|
+|+score|
+|-score|
+|Total|	
