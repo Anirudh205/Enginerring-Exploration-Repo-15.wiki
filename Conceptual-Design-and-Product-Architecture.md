@@ -16,5 +16,11 @@
 
 ![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Screenshot%20(4).png?raw=true)
 
+## 2.3.1 Sub Systems Identified 
+1.  Tape handling unit
+2.  Indication unit
+3.  Dispensing unit
+4.  Casing
+
 ## Morphological Chart
 ![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/snip1.PNG?raw=true)![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/snip2.PNG?raw=true)
