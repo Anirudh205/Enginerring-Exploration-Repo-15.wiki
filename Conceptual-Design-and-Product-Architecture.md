@@ -1,6 +1,6 @@
-# 2. Conceptual Design and Product Architecture 
+# Conceptual Design and Product Architecture 
 
-## 2.1 Establishing Functions
+## Establishing Functions
   ###  Sl.No  Functions
 1.	         Rolling of tape.
 2.	         Holding the tape.
@@ -24,6 +24,12 @@
 
 ## Morphological Chart
 ![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Capture5.PNG?raw=true)![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Capture4.PNG?raw=true)
+
+## Concept Generation
+### Concept 1
+![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Concept%201.jpeg?raw=true)
+### Concept 2
+
 
 ## Weightage to objective
 |SL NO.|OBJECTIVES|WEIGHTAGES|
