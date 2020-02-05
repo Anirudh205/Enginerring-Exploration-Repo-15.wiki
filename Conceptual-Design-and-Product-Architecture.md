@@ -23,7 +23,7 @@
 4.       Casing
 
 ## Morphological Chart
-![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/capture3.PNG?raw=true)
+![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/capture3.PNG?raw=true)![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Capture4.PNG?raw=true)
 
 ## Weightage to objective
 |SL NO.|OBJECTIVES|WEIGHTAGES|
