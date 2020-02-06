@@ -47,11 +47,11 @@ Concept 4
 ## Pugh Chart
 |OBJECTIVES|CONCEPT 1|CONCEPT 2|CONCEPT 3|CONCEPT 4|
 |--|--|--|--|--|
-|Semi-automatic|	
-|Safety|	
-|Portability|	
-|User-friendly|	
-|Indication|
-|+score|
-|-score|
-|Total|	
+|Semi-automatic|++|Datum|++|++|	
+|Safety|++|Datum|+|++|	
+|Portability|-|Datum|++|+|
+|User-friendly|+|Datum|++|+|
+|Indication|++|Datum|++|-|
+|+score|46|0|58|47|
+|-score|7|0|0|3|
+|Total|39|0|58|44|
