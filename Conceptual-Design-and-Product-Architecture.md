@@ -29,7 +29,7 @@
 ### Concept 1
 ![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Concept%201.jpeg?raw=true)
 ### Concept 2
-
+![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Concept%202.jpg?raw=true)
 
 ## Weightage to objective
 |SL NO.|OBJECTIVES|WEIGHTAGES|
