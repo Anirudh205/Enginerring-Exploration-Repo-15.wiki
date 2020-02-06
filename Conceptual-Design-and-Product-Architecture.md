@@ -54,7 +54,7 @@ Concept 4
 |Indication|++|Datum|++|-|
 |+score|46|0|58|47|
 |-score|7|0|0|3|
+|Total|39|0|58|44|
 
 ## Selected design
 ![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Concept%203.jpeg?raw=true)
-|Total|39|0|58|44|
