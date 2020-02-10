@@ -27,7 +27,7 @@
 
 ## Concept Generation
 ### Concept 1
-![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Concept%201.jpeg?raw=true)
+
 ### Concept 2
 ![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Concept%202.jpg?raw=true)
 ### Concept 3
@@ -57,4 +57,3 @@ Concept 4
 |Total|39|0|58|44|
 
 ## Selected design
-![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Concept%203.jpeg?raw=true)
