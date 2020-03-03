@@ -1,5 +1,5 @@
 # Bill of Materials
-![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Capture10.PNG?raw=true)
+![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Capture12.PNG?raw=true)
 
 # Circuit Diagram
 ![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Capture11.PNG?raw=true)
