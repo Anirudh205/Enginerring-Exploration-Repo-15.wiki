@@ -14,4 +14,4 @@
 ![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Screenshot%20(15).png?raw=true)
 
 # Sub-System 3
-![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Screenshot%20(14).png?raw=true)
+![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Capture13.PNG?raw=true)
