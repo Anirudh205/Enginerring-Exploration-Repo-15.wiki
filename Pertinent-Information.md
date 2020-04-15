@@ -16,6 +16,10 @@ A tape dispenser is an object that holds a roll of tape and has a mechanism at o
 
 (https://www.instructables.com/howto/automatic+tape+dispenser/)
 
+[dispensing mechanism](https://youtu.be/THGB1b5YaAg)
+
+[cutting mechanism](https://youtu.be/AXtKHnHlt0c)
+
 ## Solutions and available products
 (https://dir.indiamart.com/impcat/auto-tape-dispenser.html)
 
