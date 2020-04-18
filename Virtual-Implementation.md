@@ -32,7 +32,7 @@ rpm of motor required=**60rpm**
 
 **3.Cutting of tape**
 
-We will be using servo motor for movement of blade in angels for cutting of tape.
+servo meter will be used.
 
 ## BATTERY SIZING
 
