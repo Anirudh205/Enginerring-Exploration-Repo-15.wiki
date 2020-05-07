@@ -48,7 +48,7 @@ Therefor battery sizing=no of motors*current supply*no of hours =3*3*0.3 = **=2.
 ![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Capture18.PNG?raw=true)
 
 # Flowchart
-![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Screenshot%20(2).png?raw=true)
+![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Picture1.png?raw=true)
 
 # Sub-System 1
 ![](https://github.com/H-Division-2019-2020-Even/Repo-15/blob/master/Capture14.PNG?raw=true)
